@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HarnessLab | AI Engineering Console</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">H</div>
+            <div>
+                <h2>HarnessLab</h2>
+                <span>ENGINEERING CONSOLE</span>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+        <nav>
+            <a class="active" href="#">▦ &nbsp; Overview</a>
+            <a href="#task-section">⌘ &nbsp; Run Agent</a>
+            <a href="#output-section">▤ &nbsp; Execution Logs</a>
+            <a href="#metrics">◈ &nbsp; Evaluations</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="status-dot"></div>
+            <div>
+                <strong>System Ready</strong>
+                <span>Harness operational</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Overview</span>
+                <h1>Agent Dashboard</h1>
+            </div>
+            <div class="top-right">
+                <span class="online"><i></i> System Online</span>
+                <div class="avatar">HL</div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <span class="eyebrow">AI AGENT CONTROL CENTER</span>
+                <h2>Build. Execute. Verify.</h2>
+                <p>Monitor your coding agent and control its execution through the harness.</p>
+            </div>
+            <div class="welcome-icon">⌘</div>
+        </section>
+
+        <!-- LIVE METRICS -->
+        <section class="metrics" id="metrics">
+
+            <div class="metric-card">
+                <span>Total Executions</span>
+                <h2 id="totalExecutions">--</h2>
+                <small>Recorded runs</small>
+            </div>
+
+            <div class="metric-card">
+                <span>Verified Executions</span>
+                <h2 id="successfulExecutions">--</h2>
+                <small>Passed verification</small>
+            </div>
+
+            <div class="metric-card">
+                <span>Failed Verifications</span>
+                <h2 id="failedVerifications">--</h2>
+                <small>Require attention</small>
+            </div>
+
+            <div class="metric-card">
+                <span>Success Rate</span>
+                <h2 id="successRate">--</h2>
+                <small>Based on execution history</small>
+            </div>
+
+        </section>
+
+        <section class="workspace">
+
+            <div class="panel task-panel" id="task-section">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">NEW EXECUTION</span>
+                        <h2>Give Your Agent a Task</h2>
+                    </div>
+                    <span class="tag">GPT-OSS-20B</span>
+                </div>
+
+                <label for="task">Task Description</label>
+
+                <textarea
+                    id="task"
+                    placeholder="Describe your coding task..."
+                ></textarea>
+
+                <div class="task-footer">
+                    <span>Execution controlled by HarnessLab</span>
+                    <button id="runBtn">Run Agent <span>→</span></button>
+                </div>
+            </div>
+
+            <div class="panel execution-panel" id="output-section">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">LIVE MONITOR</span>
+                        <h2>Agent Output</h2>
+                    </div>
+                    <span class="live-tag"><i></i> READY</span>
+                </div>
+
+                <pre id="output">Waiting for a task...
+
+Your agent's execution results
+will appear here.</pre>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>HarnessLab v1.0</span>
+            <span>AI Agent + Harness Engineering</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
